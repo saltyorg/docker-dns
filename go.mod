@@ -1,10 +1,10 @@
 module docker-dns
 
-go 1.27
+go 1.27.5
 
 require (
-	github.com/cloudflare/cloudflare-go/v7 v7.9.0
-	golang.org/x/net v0.58.0
+	github.com/cloudflare/cloudflare-go/v7 v7.16.0
+	golang.org/x/net v0.65.0
 )
 
 require (
